@@ -212,14 +212,14 @@ server <- function(input, output, session) {
     d <- density(residuals)
     h <- hist(residuals, plot = FALSE)
     hist(residuals,
-         main = "Histogram of Residuals", xlab = "Residuals",
+         main = "Residuals Histogram", xlab = "Residuals",
          col  = "#569BBDC0", prob = TRUE,
          ylim = c(0, max(max(d$y), max(h$density))))
     lines(d, col = "#569BBD", lwd = 2)
     
     # Normal Q-Q plot
     qqnorm(residuals, pch = 19, col = "#569BBDC0",
-           main = "Q-Q Plot of Residuals")
+           main = "Residuals Q-Q Plot")
     qqline(residuals, col = "#569BBD", lwd = 2)
     
   })
