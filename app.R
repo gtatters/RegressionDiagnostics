@@ -203,7 +203,7 @@ server <- function(input, output, session) {
     
     # Residuals vs Fitted
     plot(residuals ~ predicted,
-         main = "Residuals vs. Fitted Values",
+         main = "Residuals vs. Fitted",
          xlab = "Fitted Values", ylab = "Residuals",
          pch = 19, col = "#569BBDC0")
     abline(h = 0, lty = 2)
@@ -219,7 +219,7 @@ server <- function(input, output, session) {
     
     # Normal Q-Q plot
     qqnorm(residuals, pch = 19, col = "#569BBDC0",
-           main = "Normal Q-Q Plot of Residuals")
+           main = "Q-Q Plot of Residuals")
     qqline(residuals, col = "#569BBD", lwd = 2)
     
   })
